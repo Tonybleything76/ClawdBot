@@ -442,6 +442,12 @@ export const MoltbotSchema = z
           })
           .strict()
           .optional(),
+        devices: z
+          .object({
+            autoApprove: z.enum(["none", "tailscale"]).optional(),
+          })
+          .strict()
+          .optional(),
       })
       .strict()
       .optional(),
